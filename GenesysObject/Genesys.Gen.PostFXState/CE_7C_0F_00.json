@@ -1,0 +1,115 @@
+{
+    "Genesys.Gen.PostFXState": {
+        "TypeID": "0x000029C9",
+        "TypeIDType": 0,
+        "TypeIDIndex": 0,
+        "Properties": {
+            "ColourCubesCount": 2,
+            "ColourCubes": [{
+                "Genesys.Gen.PostFXState.ColourCubeSettings": {
+                    "TypeID": "0x00003316",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "ColourCube": { "Id": null, "Index": null, "IdType": null },
+                        "GameChangerID": "0x00000000",
+                        "Zero_If_Not_Set": true
+                    }
+                }
+            }, {
+                "Genesys.Gen.PostFXState.ColourCubeSettings": {
+                    "TypeID": "0x00003316",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "ColourCube": { "Id": null, "Index": null, "IdType": null },
+                        "GameChangerID": "0x00000000",
+                        "Zero_If_Not_Set": true
+                    }
+                }
+            }],
+            "Bloom_Value_Modification": {
+                "Genesys.Gen.PostFXState.ValueModifier": {
+                    "TypeID": "0x00003317",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x00000000",
+                        "Modification_Value": 0.0,
+                        "Modification_Type": "None"
+                    }
+                }
+            },
+            "Colour_Cube_Value_Modification": {
+                "Genesys.Gen.PostFXState.ValueModifier": {
+                    "TypeID": "0x00003317",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x00000000",
+                        "Modification_Value": 0.0,
+                        "Modification_Type": "None"
+                    }
+                }
+            },
+            "DOF_Value_Modification": {
+                "Genesys.Gen.PostFXState.ValueModifier": {
+                    "TypeID": "0x00003317",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x00000000",
+                        "Modification_Value": 0.0,
+                        "Modification_Type": "None"
+                    }
+                }
+            },
+            "General_Value_Modification": {
+                "Genesys.Gen.PostFXState.ValueModifier": {
+                    "TypeID": "0x00003317",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x00000000",
+                        "Modification_Value": 0.0,
+                        "Modification_Type": "None"
+                    }
+                }
+            },
+            "Vignette_Value_Modification": {
+                "Genesys.Gen.PostFXState.ValueModifier": {
+                    "TypeID": "0x00003317",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x00000000",
+                        "Modification_Value": 0.0,
+                        "Modification_Type": "None"
+                    }
+                }
+            },
+            "ActivityBinding": {
+                "Capacity": 1,
+                "Buffer": ""
+            },
+            "KeyframeBlendBinding": {
+                "Capacity": 1,
+                "Buffer": ""
+            },
+            "ValueBinding": {
+                "Capacity": 1,
+                "Buffer": ""
+            },
+            "KeyFrame1": { "Id": "0x000F7CCF", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+            "KeyFrame2": { "Id": null, "Index": null, "IdType": null },
+            "GameChangerID": "0x000F7CCE",
+            "RateOfChange": 0.0,
+            "Value": 1.0,
+            "ChangeBehaviour": "Match",
+            "Use_Bloom": true,
+            "Use_DOF": false,
+            "Use_General_FX": true,
+            "Use_Vignette": true
+        }
+    }
+}

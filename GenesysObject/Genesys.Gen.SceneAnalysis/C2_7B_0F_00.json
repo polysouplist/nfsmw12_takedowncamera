@@ -1,0 +1,405 @@
+{
+    "Genesys.Gen.SceneAnalysis": {
+        "TypeID": "0x0006CC82",
+        "TypeIDType": 0,
+        "TypeIDIndex": 0,
+        "Properties": {
+            "GameChangerID": "0x000F7BC2",
+            "AnalysersCount": 9,
+            "Analysers": [{
+                "Genesys.Gen.NearestRaceCarSceneAnalyser": {
+                    "TypeID": "0x0006CCE2",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "Offset": {
+                            "Genesys.Gen.SceneAnalyser.Transform": {
+                                "TypeID": "0x0006CC85",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Rotation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    },
+                                    "Translation": {
+                                        "Elements": [0.0, 0.5, 0.0]
+                                    }
+                                }
+                            }
+                        },
+                        "GameChangerID": "0x000F7BC3",
+                        "GraceTime": 0.0,
+                        "MaxDistanceFromLocalPlayer": 50.0,
+                        "Name": 719420432,
+                        "TargetName": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "FailAngularVelocityThreshold": 0.0,
+                        "FailLinearVelocityThreshold": 0.0,
+                        "LossOfSightGracePeriod": 0.5,
+                        "MovementDirectionBias": 0.5,
+                        "PositionBias": 1.0,
+                        "RadiusAroundScene": 0.0,
+                        "VelocityFailMinimumTime": 0.0,
+                        "TargetType": "None",
+                        "Line_Test_Type": "To_Camera",
+                        "Find_Furthest_Race_Car_Instead": false,
+                        "LatchToInitialTarget": true,
+                        "OnlyWithinRadiusAroundScene": false,
+                        "UseMovementDirectionBias": false
+                    }
+                }
+            }, {
+                "Genesys.Gen.NearestRaceCarSceneAnalyser": {
+                    "TypeID": "0x0006CCE2",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "Offset": {
+                            "Genesys.Gen.SceneAnalyser.Transform": {
+                                "TypeID": "0x0006CC85",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Rotation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    },
+                                    "Translation": {
+                                        "Elements": [0.0, 1.0, -4.0]
+                                    }
+                                }
+                            }
+                        },
+                        "GameChangerID": "0x000F7CC5",
+                        "GraceTime": 0.0,
+                        "MaxDistanceFromLocalPlayer": 100.0,
+                        "Name": 949482005,
+                        "TargetName": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "FailAngularVelocityThreshold": 0.5,
+                        "FailLinearVelocityThreshold": 0.20000000298023224,
+                        "LossOfSightGracePeriod": 0.5,
+                        "MovementDirectionBias": 0.5,
+                        "PositionBias": 0.0,
+                        "RadiusAroundScene": 5.0,
+                        "VelocityFailMinimumTime": 0.0,
+                        "TargetType": "None",
+                        "Line_Test_Type": "None",
+                        "Find_Furthest_Race_Car_Instead": false,
+                        "LatchToInitialTarget": true,
+                        "OnlyWithinRadiusAroundScene": true,
+                        "UseMovementDirectionBias": false
+                    }
+                }
+            }, {
+                "Genesys.Gen.GroundAlignedSceneAnalyser": {
+                    "TypeID": "0x000A2082",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "Offset": {
+                            "Genesys.Gen.SceneAnalyser.Transform": {
+                                "TypeID": "0x0006CC85",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Rotation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    },
+                                    "Translation": {
+                                        "Elements": [0.0, 5.0, 0.0]
+                                    }
+                                }
+                            }
+                        },
+                        "GameChangerID": "0x000F7CC8",
+                        "GraceTime": 0.0,
+                        "MaxDistanceFromLocalPlayer": 500.0,
+                        "Name": 1637508880,
+                        "TransformBinding": {
+                            "Capacity": 39,
+                            "Buffer": "SAS.Analyser[\"BehindPlayer\"].Transform"
+                        }
+                    }
+                }
+            }, {
+                "Genesys.Gen.LineTestSceneAnalyser": {
+                    "TypeID": "0x000F7B84",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "Offset": {
+                            "Genesys.Gen.SceneAnalyser.Transform": {
+                                "TypeID": "0x0006CC85",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Rotation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    },
+                                    "Translation": {
+                                        "Elements": [0.0, 0.0, -1.75]
+                                    }
+                                }
+                            }
+                        },
+                        "GameChangerID": "0x000A208D",
+                        "GraceTime": 0.0,
+                        "MaxDistanceFromLocalPlayer": 500.0,
+                        "Name": 260227417,
+                        "PreLineTestOffset": {
+                            "Genesys.Gen.SceneAnalyser.Transform": {
+                                "TypeID": "0x0006CC85",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Rotation": {
+                                        "Elements": [90.0, 0.0, 0.0]
+                                    },
+                                    "Translation": {
+                                        "Elements": [0.0, 5.0, 0.0]
+                                    }
+                                }
+                            }
+                        },
+                        "TransformBinding": {
+                            "Capacity": 38,
+                            "Buffer": "SAS.Analyser[\"BehindPlayer\"].Position"
+                        },
+                        "RaceCarIndicesToIgnoreCount": 0,
+                        "LineLength": 10.0,
+                        "MinimumValidDistance": 0.0,
+                        "LineTest": "None",
+                        "TestRaceCars": false,
+                        "TestTraffic": false,
+                        "TestWorld": true
+                    }
+                }
+            }, {
+                "Genesys.Gen.LocalPlayerRotationSceneAnalyser": {
+                    "TypeID": "0x000F7B92",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "Offset": {
+                            "Genesys.Gen.SceneAnalyser.Transform": {
+                                "TypeID": "0x0006CC85",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Rotation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    },
+                                    "Translation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    }
+                                }
+                            }
+                        },
+                        "GameChangerID": "0x000F7C03",
+                        "GraceTime": 0.4000000059604645,
+                        "MaxDistanceFromLocalPlayer": 200.0,
+                        "Name": 2617204446,
+                        "MaximumThresholds": {
+                            "Elements": [1000.0, 1000.0, 1000.0]
+                        },
+                        "MinimumThresholds": {
+                            "Elements": [0.20000000298023224, 0.20000000298023224, 0.20000000298023224]
+                        },
+                        "RaceCarIndexBinding": {
+                            "Capacity": 33,
+                            "Buffer": "SAS.Analyser[\"AI\"].TargetRaceCar"
+                        },
+                        "State": "Any",
+                        "NoMaximum": true
+                    }
+                }
+            }, {
+                "Genesys.Gen.SpeedSceneAnalyser": {
+                    "TypeID": "0x000A207D",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "Offset": {
+                            "Genesys.Gen.SceneAnalyser.Transform": {
+                                "TypeID": "0x0006CC85",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Rotation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    },
+                                    "Translation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    }
+                                }
+                            }
+                        },
+                        "GameChangerID": "0x000F7C04",
+                        "GraceTime": 0.4000000059604645,
+                        "MaxDistanceFromLocalPlayer": 200.0,
+                        "Name": 1641020655,
+                        "RaceCarIndexBinding": {
+                            "Capacity": 33,
+                            "Buffer": "SAS.Analyser[\"AI\"].TargetRaceCar"
+                        },
+                        "Maximum": 500.0,
+                        "Minimum": 0.5,
+                        "NoMaximum": true
+                    }
+                }
+            }, {
+                "Genesys.Gen.CollisionSceneAnalyser": {
+                    "TypeID": "0x000A206A",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "Offset": {
+                            "Genesys.Gen.SceneAnalyser.Transform": {
+                                "TypeID": "0x0006CC85",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Rotation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    },
+                                    "Translation": {
+                                        "Elements": [0.0, 0.0, 6.0]
+                                    }
+                                }
+                            }
+                        },
+                        "GameChangerID": "0x00162EBC",
+                        "GraceTime": 0.0,
+                        "MaxDistanceFromLocalPlayer": 500.0,
+                        "Name": 2744373028,
+                        "RaceCarIndexBinding": {
+                            "Capacity": 33,
+                            "Buffer": "SAS.Analyser[\"AI\"].TargetRaceCar"
+                        },
+                        "CollisionForceMultiplier": 1.0,
+                        "CollisionForceRangeMax": 30000.0,
+                        "CollisionForceRangeMin": 1000.0,
+                        "LatchToFirstCollisionTarget": true
+                    }
+                }
+            }, {
+                "Genesys.Gen.GroundAlignedSceneAnalyser": {
+                    "TypeID": "0x000A2082",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "Offset": {
+                            "Genesys.Gen.SceneAnalyser.Transform": {
+                                "TypeID": "0x0006CC85",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Rotation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    },
+                                    "Translation": {
+                                        "Elements": [0.0, 3.0, 0.0]
+                                    }
+                                }
+                            }
+                        },
+                        "GameChangerID": "0x00162EBD",
+                        "GraceTime": 0.0,
+                        "MaxDistanceFromLocalPlayer": 500.0,
+                        "Name": 772142118,
+                        "TransformBinding": {
+                            "Capacity": 38,
+                            "Buffer": "SAS.Analyser[\"AICollision\"].Transform"
+                        }
+                    }
+                }
+            }, {
+                "Genesys.Gen.LineTestSceneAnalyser": {
+                    "TypeID": "0x000F7B84",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "Offset": {
+                            "Genesys.Gen.SceneAnalyser.Transform": {
+                                "TypeID": "0x0006CC85",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Rotation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    },
+                                    "Translation": {
+                                        "Elements": [0.0, 0.0, -0.15000000596046448]
+                                    }
+                                }
+                            }
+                        },
+                        "GameChangerID": "0x00162EBE",
+                        "GraceTime": 0.0,
+                        "MaxDistanceFromLocalPlayer": 500.0,
+                        "Name": 3810016355,
+                        "PreLineTestOffset": {
+                            "Genesys.Gen.SceneAnalyser.Transform": {
+                                "TypeID": "0x0006CC85",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Rotation": {
+                                        "Elements": [90.0, 0.0, 0.0]
+                                    },
+                                    "Translation": {
+                                        "Elements": [0.0, 5.0, 0.0]
+                                    }
+                                }
+                            }
+                        },
+                        "TransformBinding": {
+                            "Capacity": 43,
+                            "Buffer": "SAS.Analyser[\"AICollisionGround\"].Position"
+                        },
+                        "RaceCarIndicesToIgnoreCount": 0,
+                        "LineLength": 10.0,
+                        "MinimumValidDistance": 0.0,
+                        "LineTest": "None",
+                        "TestRaceCars": false,
+                        "TestTraffic": false,
+                        "TestWorld": true
+                    }
+                }
+            }],
+            "AliasesCount": 1,
+            "Aliases": {
+                "Genesys.Gen.SceneAnalysis.AnalyserAlias": {
+                    "TypeID": "0x00090121",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "AnalysersCount": 1,
+                        "Analysers": "0x000A208D",
+                        "Name": 3372822568
+                    }
+                }
+            },
+            "ValidityTestCount": 1,
+            "ValidityTest": {
+                "Genesys.Gen.SceneAnalysis.SceneAnalyserSet": {
+                    "TypeID": "0x00090120",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "SceneAnalysersCount": 3,
+                        "SceneAnalysers": [
+                            ["0x000F7C03"],
+                            ["0x000F7C04"],
+                            ["0x000F7BC3"]
+                        ]
+                    }
+                }
+            }
+        }
+    }
+}

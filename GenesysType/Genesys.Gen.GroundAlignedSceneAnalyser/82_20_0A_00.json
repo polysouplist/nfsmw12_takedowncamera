@@ -1,0 +1,276 @@
+{
+    "Genesys.Gen.GroundAlignedSceneAnalyser": {
+        "ID": "0x000A2082",
+        "Version": "0x5FE29230",
+        "Size": "0x60",
+        "Alignment": "0x10",
+        "NativeType": "E_NATIVETYPE_GENESYSOBJECT",
+        "GenesysVersion": "0x2",
+        "BaseTypeInfo": {
+            "Id": "0x0006CC83",
+            "ResourceTypeId": 0,
+            "Index": 0,
+            "IdType": "E_ID_TYPE_GAMECHANGER",
+            "BaseType": "Genesys.Gen.SceneAnalyser",
+            "BaseTypeVersion": "0xD2E542F6"
+        },
+        "Properties": {
+            "Offset": {
+                "Type": "Genesys.Gen.SceneAnalyser.Transform",
+                "TypeVersion": "0x69349C75",
+                "ImportNativeType": "E_NATIVETYPE_GENESYSOBJECT",
+                "Offset": "0x10",
+                "Count": "0x1",
+                "TypeSize": "0x30",
+                "TypeAlignment": "0x10",
+                "ValueType": [
+                    "E_VALUETYPE_VALUE"
+                ],
+                "ImportTypeInfo": {
+                    "Id": "0x0006CC85",
+                    "ResourceTypeId": 0,
+                    "Index": 0,
+                    "IdType": "E_ID_TYPE_GAMECHANGER"
+                },
+                "BaseTypeInfo": {
+                    "Id": "0x2EDB25E7",
+                    "ResourceTypeId": 0,
+                    "Index": 0,
+                    "IdType": "E_ID_TYPE_NORMAL",
+                    "BaseType": "Genesys.Object",
+                    "BaseTypeVersion": "0xD7249543"
+                },
+                "ArrayCountProperty": null,
+                "Properties": {
+                    "Rotation": {
+                        "Type": "rw.math.vpu.Vector3",
+                        "TypeVersion": "0xF399F5A5",
+                        "ImportNativeType": "E_NATIVETYPE_OBJECT",
+                        "Offset": "0x10",
+                        "Count": "0x1",
+                        "TypeSize": "0x10",
+                        "TypeAlignment": "0x10",
+                        "ValueType": [
+                            "E_VALUETYPE_VALUE"
+                        ],
+                        "ImportTypeInfo": {
+                            "Id": "0xB6440AB1",
+                            "ResourceTypeId": 0,
+                            "Index": 0,
+                            "IdType": "E_ID_TYPE_NORMAL"
+                        },
+                        "ArrayCountProperty": null,
+                        "Properties": {
+                            "Elements": {
+                                "Type": "float32_t",
+                                "TypeVersion": "0x9F5697E4",
+                                "ImportNativeType": "E_NATIVETYPE_FLOAT",
+                                "Offset": "0x0",
+                                "Count": "0x3",
+                                "TypeSize": "0x4",
+                                "TypeAlignment": "0x4",
+                                "ValueType": [
+                                    "E_VALUETYPE_ARRAY",
+                                    "E_VALUETYPE_VALUE"
+                                ],
+                                "ImportTypeInfo": {
+                                    "Id": "0x530A6D87",
+                                    "ResourceTypeId": 0,
+                                    "Index": 0,
+                                    "IdType": "E_ID_TYPE_NORMAL"
+                                },
+                                "ArrayCountProperty": null,
+                                "Properties": {}
+                            }
+                        }
+                    },
+                    "Translation": {
+                        "Type": "rw.math.vpu.Vector3",
+                        "TypeVersion": "0xF399F5A5",
+                        "ImportNativeType": "E_NATIVETYPE_OBJECT",
+                        "Offset": "0x20",
+                        "Count": "0x1",
+                        "TypeSize": "0x10",
+                        "TypeAlignment": "0x10",
+                        "ValueType": [
+                            "E_VALUETYPE_VALUE"
+                        ],
+                        "ImportTypeInfo": {
+                            "Id": "0xB6440AB1",
+                            "ResourceTypeId": 0,
+                            "Index": 0,
+                            "IdType": "E_ID_TYPE_NORMAL"
+                        },
+                        "ArrayCountProperty": null,
+                        "Properties": {
+                            "Elements": {
+                                "Type": "float32_t",
+                                "TypeVersion": "0x9F5697E4",
+                                "ImportNativeType": "E_NATIVETYPE_FLOAT",
+                                "Offset": "0x0",
+                                "Count": "0x3",
+                                "TypeSize": "0x4",
+                                "TypeAlignment": "0x4",
+                                "ValueType": [
+                                    "E_VALUETYPE_ARRAY",
+                                    "E_VALUETYPE_VALUE"
+                                ],
+                                "ImportTypeInfo": {
+                                    "Id": "0x530A6D87",
+                                    "ResourceTypeId": 0,
+                                    "Index": 0,
+                                    "IdType": "E_ID_TYPE_NORMAL"
+                                },
+                                "ArrayCountProperty": null,
+                                "Properties": {}
+                            }
+                        }
+                    }
+                }
+            },
+            "GameChangerID": {
+                "Type": "CgsCore.UniqueId",
+                "TypeVersion": "0xEFB90683",
+                "ImportNativeType": "E_NATIVETYPE_INTEGER",
+                "Offset": "0x40",
+                "Count": "0x1",
+                "TypeSize": "0x4",
+                "TypeAlignment": "0x4",
+                "ValueType": [
+                    "E_VALUETYPE_VALUE"
+                ],
+                "ImportTypeInfo": {
+                    "Id": "0xB92285F2",
+                    "ResourceTypeId": 0,
+                    "Index": 0,
+                    "IdType": "E_ID_TYPE_NORMAL"
+                },
+                "ArrayCountProperty": null,
+                "Properties": {}
+            },
+            "GraceTime": {
+                "Type": "float32_t",
+                "TypeVersion": "0x9F5697E4",
+                "ImportNativeType": "E_NATIVETYPE_FLOAT",
+                "Offset": "0x44",
+                "Count": "0x1",
+                "TypeSize": "0x4",
+                "TypeAlignment": "0x4",
+                "ValueType": [
+                    "E_VALUETYPE_VALUE"
+                ],
+                "ImportTypeInfo": {
+                    "Id": "0x530A6D87",
+                    "ResourceTypeId": 0,
+                    "Index": 0,
+                    "IdType": "E_ID_TYPE_NORMAL"
+                },
+                "ArrayCountProperty": null,
+                "Properties": {}
+            },
+            "MaxDistanceFromLocalPlayer": {
+                "Type": "float32_t",
+                "TypeVersion": "0x9F5697E4",
+                "ImportNativeType": "E_NATIVETYPE_FLOAT",
+                "Offset": "0x48",
+                "Count": "0x1",
+                "TypeSize": "0x4",
+                "TypeAlignment": "0x4",
+                "ValueType": [
+                    "E_VALUETYPE_VALUE"
+                ],
+                "ImportTypeInfo": {
+                    "Id": "0x530A6D87",
+                    "ResourceTypeId": 0,
+                    "Index": 0,
+                    "IdType": "E_ID_TYPE_NORMAL"
+                },
+                "ArrayCountProperty": null,
+                "Properties": {}
+            },
+            "Name": {
+                "Type": "uint32_t",
+                "TypeVersion": "0x69652ED4",
+                "ImportNativeType": "E_NATIVETYPE_UNSIGNED_INTEGER",
+                "Offset": "0x4C",
+                "Count": "0x1",
+                "TypeSize": "0x4",
+                "TypeAlignment": "0x4",
+                "ValueType": [
+                    "E_VALUETYPE_VALUE"
+                ],
+                "ImportTypeInfo": {
+                    "Id": "0x0E2AF381",
+                    "ResourceTypeId": 0,
+                    "Index": 0,
+                    "IdType": "E_ID_TYPE_NORMAL"
+                },
+                "ArrayCountProperty": null,
+                "Properties": {}
+            },
+            "TransformBinding": {
+                "Type": "CgsCore.StringBase",
+                "TypeVersion": "0xBEEAFB95",
+                "ImportNativeType": "E_NATIVETYPE_OBJECT",
+                "Offset": "0x50",
+                "Count": "0x1",
+                "TypeSize": "0x8",
+                "TypeAlignment": "0x4",
+                "ValueType": [
+                    "E_VALUETYPE_VALUE"
+                ],
+                "ImportTypeInfo": {
+                    "Id": "0x40404301",
+                    "ResourceTypeId": 0,
+                    "Index": 0,
+                    "IdType": "E_ID_TYPE_NORMAL"
+                },
+                "ArrayCountProperty": null,
+                "Properties": {
+                    "Buffer": {
+                        "Type": "char",
+                        "TypeVersion": "0xF7C15205",
+                        "ImportNativeType": "E_NATIVETYPE_CHAR",
+                        "Offset": "0x0",
+                        "Count": "0x1",
+                        "TypeSize": "0x1",
+                        "TypeAlignment": "0x1",
+                        "ValueType": [
+                            "E_VALUETYPE_OFFSET",
+                            "E_VALUETYPE_ARRAY",
+                            "E_VALUETYPE_VALUE"
+                        ],
+                        "ImportTypeInfo": {
+                            "Id": "0x8CFE579F",
+                            "ResourceTypeId": 0,
+                            "Index": 0,
+                            "IdType": "E_ID_TYPE_NORMAL"
+                        },
+                        "ArrayCountProperty": "Capacity",
+                        "Properties": {}
+                    },
+                    "Capacity": {
+                        "Type": "uint32_t",
+                        "TypeVersion": "0x69652ED4",
+                        "ImportNativeType": "E_NATIVETYPE_UNSIGNED_INTEGER",
+                        "Offset": "0x4",
+                        "Count": "0x1",
+                        "TypeSize": "0x4",
+                        "TypeAlignment": "0x4",
+                        "ValueType": [
+                            "E_VALUETYPE_VALUE"
+                        ],
+                        "ImportTypeInfo": {
+                            "Id": "0x0E2AF381",
+                            "ResourceTypeId": 0,
+                            "Index": 0,
+                            "IdType": "E_ID_TYPE_NORMAL"
+                        },
+                        "ArrayCountProperty": null,
+                        "Properties": {}
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,1954 @@
+{
+    "Genesys.Gen.Sequence": {
+        "TypeID": "0x0003F7A2",
+        "TypeIDType": 0,
+        "TypeIDIndex": 0,
+        "Properties": {
+            "Binding": {
+                "Capacity": 24,
+                "Buffer": "Polly's Takedown Camera"
+            },
+            "GameChangerID": "0x000F7BEE",
+            "Binding_Max": 0.0,
+            "Binding_Min": 0.0,
+            "SequenceItemsCount": 22,
+            "SequenceItems": [{
+                "Genesys.Gen.BusMixerChannelSequenceItem": {
+                    "TypeID": "0x0003F6D3",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x00162F04",
+                        "EndTime": 3.0,
+                        "StartTime": 0.0,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Bus": "0x0003F76E",
+                        "Automated_ValuesCount": 2,
+                        "Automated_Values": [{
+                            "Genesys.Gen.BusMixerChannelSequenceItem.BusMixerChannelDoubleValue": {
+                                "TypeID": "0x0003F6D4",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "ModulatingValue": {
+                                        "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Binding_Exponent": 1.0,
+                                                "Binding_Range_Max": 1.0,
+                                                "Binding_Range_Min": 0.0,
+                                                "Output_Value_Max": 24000.0,
+                                                "Output_Value_Min": 5000.0,
+                                                "Value": 24000.0,
+                                                "AnimPointCount": 3,
+                                                "AnimPoints": [{
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 2.555335283279419,
+                                                            "TangentInY": -3.5,
+                                                            "TangentOutX": 1.418925404548645,
+                                                            "TangentOutY": -2.299999952316284
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.6175609827041626,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 0.4879804253578186,
+                                                            "TangentInY": -0.30000001192092896,
+                                                            "TangentOutX": 0.9900683760643005,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 1.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.18763428926467896,
+                                                            "TangentInY": 1.2000000476837158,
+                                                            "TangentOutX": 0.1975659281015396,
+                                                            "TangentOutY": 1.2000000476837158
+                                                        }
+                                                    }
+                                                }],
+                                                "Animation_Modulation_Type": "Multiply",
+                                                "Binding_Modulation_Type": "Multiply",
+                                                "Binding_Evaluate_Once": false,
+                                                "Binding_Invert": false
+                                            }
+                                        }
+                                    },
+                                    "BusMixerChannelProperty": "High_Shelf_Frequency"
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.BusMixerChannelSequenceItem.BusMixerChannelDoubleValue": {
+                                "TypeID": "0x0003F6D4",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "ModulatingValue": {
+                                        "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Binding_Exponent": 1.0,
+                                                "Binding_Range_Max": 1.0,
+                                                "Binding_Range_Min": 0.0,
+                                                "Output_Value_Max": 1.0,
+                                                "Output_Value_Min": 0.05000000074505806,
+                                                "Value": 1.0,
+                                                "AnimPointCount": 4,
+                                                "AnimPoints": [{
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 1.0,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.008999999612569809,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.017000000923871994,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 0.008999999612569809,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.4560000002384186,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.656000018119812,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 0.6549999713897705,
+                                                            "TangentInY": 0.8199999928474426,
+                                                            "TangentOutX": 0.5289999842643738,
+                                                            "TangentOutY": 0.6629999876022339
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 1.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.07100000232458115,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 1.0,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }],
+                                                "Animation_Modulation_Type": "Absolute",
+                                                "Binding_Modulation_Type": "Multiply",
+                                                "Binding_Evaluate_Once": false,
+                                                "Binding_Invert": false
+                                            }
+                                        }
+                                    },
+                                    "BusMixerChannelProperty": "High_Shelf_Gain"
+                                }
+                            }
+                        }]
+                    }
+                }
+            }, {
+                "Genesys.Gen.BusMixerChannelSequenceItem": {
+                    "TypeID": "0x0003F6D3",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x00162F05",
+                        "EndTime": 3.0,
+                        "StartTime": 0.0,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Bus": "0x00087BE3",
+                        "Automated_ValuesCount": 3,
+                        "Automated_Values": [{
+                            "Genesys.Gen.BusMixerChannelSequenceItem.BusMixerChannelDoubleValue": {
+                                "TypeID": "0x0003F6D4",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "ModulatingValue": {
+                                        "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Binding_Exponent": 1.0,
+                                                "Binding_Range_Max": 1.0,
+                                                "Binding_Range_Min": 0.0,
+                                                "Output_Value_Max": 1.0,
+                                                "Output_Value_Min": 0.0,
+                                                "Value": 1.0,
+                                                "AnimPointCount": 4,
+                                                "AnimPoints": [{
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.0,
+                                                            "PositionY": 0.17499999701976776,
+                                                            "TangentInX": 1.7760000228881836,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.2750000059604645,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.5860000252723694,
+                                                            "PositionY": 0.17499999701976776,
+                                                            "TangentInX": 1.0,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.3540000021457672,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.9890000224113464,
+                                                            "PositionY": 0.17499999701976776,
+                                                            "TangentInX": 0.25699999928474426,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.012000000104308128,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 1.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.013000000268220901,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 1.0,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }],
+                                                "Animation_Modulation_Type": "Absolute",
+                                                "Binding_Modulation_Type": "Multiply",
+                                                "Binding_Evaluate_Once": false,
+                                                "Binding_Invert": false
+                                            }
+                                        }
+                                    },
+                                    "BusMixerChannelProperty": "Gain"
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.BusMixerChannelSequenceItem.BusMixerChannelDoubleValue": {
+                                "TypeID": "0x0003F6D4",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "ModulatingValue": {
+                                        "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Binding_Exponent": 1.0,
+                                                "Binding_Range_Max": 1.0,
+                                                "Binding_Range_Min": 0.0,
+                                                "Output_Value_Max": 24000.0,
+                                                "Output_Value_Min": 20.0,
+                                                "Value": 24000.0,
+                                                "AnimPointCount": 3,
+                                                "AnimPoints": [{
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.0,
+                                                            "PositionY": 0.3050000071525574,
+                                                            "TangentInX": 1.0,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.5879999995231628,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.5879999995231628,
+                                                            "PositionY": 0.3050000071525574,
+                                                            "TangentInX": 0.5879999995231628,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.41200000047683716,
+                                                            "TangentOutY": 0.4169999957084656
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 1.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.41200000047683716,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 1.0,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }],
+                                                "Animation_Modulation_Type": "Absolute",
+                                                "Binding_Modulation_Type": "Multiply",
+                                                "Binding_Evaluate_Once": false,
+                                                "Binding_Invert": false
+                                            }
+                                        }
+                                    },
+                                    "BusMixerChannelProperty": "High_Shelf_Frequency"
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.BusMixerChannelSequenceItem.BusMixerChannelDoubleValue": {
+                                "TypeID": "0x0003F6D4",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "ModulatingValue": {
+                                        "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Binding_Exponent": 1.0,
+                                                "Binding_Range_Max": 1.0,
+                                                "Binding_Range_Min": 0.0,
+                                                "Output_Value_Max": 1.0,
+                                                "Output_Value_Min": 0.05000000074505806,
+                                                "Value": 1.0,
+                                                "AnimPointCount": 3,
+                                                "AnimPoints": [{
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.0,
+                                                            "PositionY": 0.2669999897480011,
+                                                            "TangentInX": 1.0,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.5849999785423279,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.5849999785423279,
+                                                            "PositionY": 0.2770000100135803,
+                                                            "TangentInX": 0.593999981880188,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.41499999165534973,
+                                                            "TangentOutY": 0.4429999887943268
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 1.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.41499999165534973,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 1.0,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }],
+                                                "Animation_Modulation_Type": "Absolute",
+                                                "Binding_Modulation_Type": "Multiply",
+                                                "Binding_Evaluate_Once": false,
+                                                "Binding_Invert": false
+                                            }
+                                        }
+                                    },
+                                    "BusMixerChannelProperty": "High_Shelf_Gain"
+                                }
+                            }
+                        }]
+                    }
+                }
+            }, {
+                "Genesys.Gen.BusMixerChannelSequenceItem": {
+                    "TypeID": "0x0003F6D3",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x00162F06",
+                        "EndTime": 3.0,
+                        "StartTime": 0.0,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Bus": "0x0003F771",
+                        "Automated_ValuesCount": 1,
+                        "Automated_Values": {
+                            "Genesys.Gen.BusMixerChannelSequenceItem.BusMixerChannelDoubleValue": {
+                                "TypeID": "0x0003F6D4",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "ModulatingValue": {
+                                        "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Binding_Exponent": 1.0,
+                                                "Binding_Range_Max": 1.0,
+                                                "Binding_Range_Min": 0.0,
+                                                "Output_Value_Max": 1.0,
+                                                "Output_Value_Min": 0.0,
+                                                "Value": 1.0,
+                                                "AnimPointCount": 4,
+                                                "AnimPoints": [{
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.8659999966621399,
+                                                            "TangentInY": -3.799999952316284,
+                                                            "TangentOutX": 0.01899999938905239,
+                                                            "TangentOutY": -3.799999952316284
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.15299999713897705,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 0.15299999713897705,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.29499998688697815,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.6510000228881836,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 0.003000000026077032,
+                                                            "TangentInY": 3.4749999046325684,
+                                                            "TangentOutX": 0.17900000512599945,
+                                                            "TangentOutY": 3.759000062942505
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 1.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.12399999797344208,
+                                                            "TangentInY": 0.08699999749660492,
+                                                            "TangentOutX": 1.3020000457763672,
+                                                            "TangentOutY": 0.6000000238418579
+                                                        }
+                                                    }
+                                                }],
+                                                "Animation_Modulation_Type": "Multiply",
+                                                "Binding_Modulation_Type": "Multiply",
+                                                "Binding_Evaluate_Once": false,
+                                                "Binding_Invert": false
+                                            }
+                                        }
+                                    },
+                                    "BusMixerChannelProperty": "Gain"
+                                }
+                            }
+                        }
+                    }
+                }
+            }, {
+                "Genesys.Gen.MixerChannelSequenceItem": {
+                    "TypeID": "0x000733F9",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x00162F07",
+                        "EndTime": 3.0,
+                        "StartTime": 0.0,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Snapshot_Property": {
+                            "Capacity": 24,
+                            "Buffer": "Player Vehicle Scraping"
+                        },
+                        "Mixer_Channel": { "Id": null, "Index": null, "IdType": null },
+                        "Double_ParamsCount": 1,
+                        "Double_Params": {
+                            "Genesys.Gen.MixerChannelSequenceItem.MixerChannelDoubleValue": {
+                                "TypeID": "0x0007340B",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "PlugIn": "0x00000000",
+                                    "PlugIn_Type": "0x00000000",
+                                    "SoundDistanceFalloffCount": 0,
+                                    "Value": {
+                                        "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Binding_Exponent": 1.0,
+                                                "Binding_Range_Max": 1.0,
+                                                "Binding_Range_Min": 0.0,
+                                                "Output_Value_Max": 4.0,
+                                                "Output_Value_Min": 1.0,
+                                                "Value": 1.0,
+                                                "AnimPointCount": 4,
+                                                "AnimPoints": [{
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.0,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 1.0,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.027000000700354576,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.021463414654135704,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.027000000700354576,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.9440239667892456,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.9710239768028259,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.9440239667892456,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.02897603251039982,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 1.0,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 0.028999999165534973,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 1.0,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }],
+                                                "Animation_Modulation_Type": "Absolute",
+                                                "Binding_Modulation_Type": "Multiply",
+                                                "Binding_Evaluate_Once": false,
+                                                "Binding_Invert": false
+                                            }
+                                        }
+                                    },
+                                    "Parameter_Name": 0,
+                                    "Automated_Property": "Gain"
+                                }
+                            }
+                        }
+                    }
+                }
+            }, {
+                "Genesys.Gen.HideHudSequenceItem": {
+                    "TypeID": "0x00072A6C",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F7BF2",
+                        "EndTime": 3.383333444595337,
+                        "StartTime": 0.0,
+                        "EnabledBindingEvaluationMode": "Constantly"
+                    }
+                }
+            }, {
+                "Genesys.Gen.SceneAnalysisSequenceItem": {
+                    "TypeID": "0x0006CC84",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F7BF3",
+                        "EndTime": 3.0,
+                        "StartTime": 0.0,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "SceneAnalysis": { "Id": "0x000F7BC2", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" }
+                    }
+                }
+            }, {
+                "Genesys.Gen.LayoutSequenceItem": {
+                    "TypeID": "0x0003F7A9",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F7C1D",
+                        "EndTime": 3.382999897003174,
+                        "StartTime": 0.0,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "AnimationRootTransformBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "Animation": { "Id": null, "Index": null, "IdType": null },
+                        "InstanceParams": { "Id": "0x0001868E", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                        "Layout": { "Id": "0x00198FAB", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                        "Skeleton": { "Id": null, "Index": null, "IdType": null },
+                        "Text1": "0x00000000",
+                        "Text2": "0x00000000",
+                        "Text3": "0x00000000",
+                        "LayoutLayer": "AboveMidgroundScreens"
+                    }
+                }
+            }, {
+                "Genesys.Gen.LayoutSequenceItem": {
+                    "TypeID": "0x0003F7A9",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x00162EB7",
+                        "EndTime": 3.0,
+                        "StartTime": 0.5,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "AnimationRootTransformBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "Animation": { "Id": null, "Index": null, "IdType": null },
+                        "InstanceParams": { "Id": "0x00162EF8", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                        "Layout": { "Id": "0x000E946F", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                        "Skeleton": { "Id": null, "Index": null, "IdType": null },
+                        "Text1": "0x00000000",
+                        "Text2": "0x00000000",
+                        "Text3": "0x00000000",
+                        "LayoutLayer": "AboveMidgroundScreens"
+                    }
+                }
+            }, {
+                "Genesys.Gen.DriveLocalPlayerWithAISequenceItem": {
+                    "TypeID": "0x00040B67",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F7C05",
+                        "EndTime": 4.0,
+                        "StartTime": 0.0,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "MaxSpeedMph": 999.0,
+                        "DrivingStyle": "Auto",
+                        "DelayReleaseOfControl": false,
+                        "SetMaxSpeed": true,
+                        "UseResetOnTrackFallback": false
+                    }
+                }
+            }, {
+                "Genesys.Gen.PostFXSequenceItem": {
+                    "TypeID": "0x0003F861",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F7CCD",
+                        "EndTime": 3.0,
+                        "StartTime": 0.0,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Intensity": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "Keyframe2Blend": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionX": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionY": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "PostFXState": { "Id": "0x000F7CCE", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                        "VignettePositionOverride": "None",
+                        "OverrideIntensity": true,
+                        "OverrideKeyFrame2Blend": false
+                    }
+                }
+            }, {
+                "Genesys.Gen.SlowMoSequenceItem": {
+                    "TypeID": "0x0007570F",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F7CD1",
+                        "EndTime": 3.0,
+                        "StartTime": 0.0,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "TimeSpeedMultiplier": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 0.699999988079071,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        }
+                    }
+                }
+            }, {
+                "Genesys.Gen.SequenceItems.ResetPlayerWithInitialSpeed": {
+                    "TypeID": "0x000F31CD",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F31CF",
+                        "EndTime": 3.0,
+                        "StartTime": 0.0,
+                        "EnabledBindingEvaluationMode": "Constantly"
+                    }
+                }
+            }, {
+                "Genesys.Gen.SequenceItems.PostFxOverrideSequenceItem": {
+                    "TypeID": "0x000F7D8C",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F839A",
+                        "EndTime": 0.20000000298023224,
+                        "StartTime": 0.10000000149011612,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Automated_ValuesCount": 1,
+                        "Automated_Values": {
+                            "Genesys.Gen.SequenceItems.PostFxOverrideSequenceItem.EffectDoubleValue": {
+                                "TypeID": "0x000F7D8E",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "ModulatingValue": {
+                                        "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Binding_Exponent": 1.0,
+                                                "Binding_Range_Max": 1.0,
+                                                "Binding_Range_Min": 0.0,
+                                                "Output_Value_Max": 1.0,
+                                                "Output_Value_Min": 0.0,
+                                                "Value": 1.0,
+                                                "AnimPointCount": 0,
+                                                "Animation_Modulation_Type": "Multiply",
+                                                "Binding_Modulation_Type": "Multiply",
+                                                "Binding_Evaluate_Once": false,
+                                                "Binding_Invert": false
+                                            }
+                                        }
+                                    },
+                                    "Automated_Property": "Brightness"
+                                }
+                            }
+                        }
+                    }
+                }
+            }, {
+                "Genesys.Gen.ClearTrafficSequenceItem": {
+                    "TypeID": "0x0005A238",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x001600FE",
+                        "EndTime": 3.132999897003174,
+                        "StartTime": 3.0160000324249268,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "PositionBindingPath": {
+                            "Capacity": 32,
+                            "Buffer": "Players.LocalPlayer.GetPosition"
+                        },
+                        "TriggerCount": 0,
+                        "Radius": 100.0
+                    }
+                }
+            }, {
+                "Genesys.Gen.SequenceItems.DynamicCameraSequenceItem": {
+                    "TypeID": "0x000F7B61",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F7BFD",
+                        "EndTime": 3.0,
+                        "StartTime": 0.10000000149011612,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "DynamicCamera": { "Id": "0x000F7BC9", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                        "ResetSceneAnalysis": "0x00000000",
+                        "AnimatedChannelsCount": 0
+                    }
+                }
+            }, {
+                "Genesys.Gen.PostFXSequenceItem": {
+                    "TypeID": "0x0003F861",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F7C16",
+                        "EndTime": 2.883666753768921,
+                        "StartTime": 2.7666666507720947,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Intensity": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 2,
+                                    "AnimPoints": [{
+                                        "": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 1,
+                                            "Properties": {
+                                                "PositionX": 0.0,
+                                                "PositionY": 0.0,
+                                                "TangentInX": 1.0,
+                                                "TangentInY": 0.0,
+                                                "TangentOutX": 1.0,
+                                                "TangentOutY": 0.0
+                                            }
+                                        }
+                                    }, {
+                                        "": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 1,
+                                            "Properties": {
+                                                "PositionX": 1.0,
+                                                "PositionY": 1.0,
+                                                "TangentInX": 1.0,
+                                                "TangentInY": 0.0,
+                                                "TangentOutX": 1.0,
+                                                "TangentOutY": 0.0
+                                            }
+                                        }
+                                    }],
+                                    "Animation_Modulation_Type": "Absolute",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "Keyframe2Blend": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionX": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionY": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "PostFXState": { "Id": "0x00007889", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                        "VignettePositionOverride": "None",
+                        "OverrideIntensity": true,
+                        "OverrideKeyFrame2Blend": false
+                    }
+                }
+            }, {
+                "Genesys.Gen.PostFXSequenceItem": {
+                    "TypeID": "0x0003F861",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F7C18",
+                        "EndTime": 3.1500000953674316,
+                        "StartTime": 2.882999897003174,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Intensity": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "Keyframe2Blend": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionX": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionY": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "PostFXState": { "Id": "0x00007889", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                        "VignettePositionOverride": "None",
+                        "OverrideIntensity": true,
+                        "OverrideKeyFrame2Blend": false
+                    }
+                }
+            }, {
+                "Genesys.Gen.PostFXSequenceItem": {
+                    "TypeID": "0x0003F861",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x000F7C19",
+                        "EndTime": 3.4000000953674316,
+                        "StartTime": 3.1500000953674316,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Intensity": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 2,
+                                    "AnimPoints": [{
+                                        "": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 1,
+                                            "Properties": {
+                                                "PositionX": 0.0,
+                                                "PositionY": 1.0,
+                                                "TangentInX": 1.0,
+                                                "TangentInY": 0.0,
+                                                "TangentOutX": 1.0,
+                                                "TangentOutY": 0.0
+                                            }
+                                        }
+                                    }, {
+                                        "": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 1,
+                                            "Properties": {
+                                                "PositionX": 1.0,
+                                                "PositionY": 0.0,
+                                                "TangentInX": 1.0,
+                                                "TangentInY": 0.0,
+                                                "TangentOutX": 1.0,
+                                                "TangentOutY": 0.0
+                                            }
+                                        }
+                                    }],
+                                    "Animation_Modulation_Type": "Absolute",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "Keyframe2Blend": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionX": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionY": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "VignettePositionBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "PostFXState": { "Id": "0x00007889", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                        "VignettePositionOverride": "None",
+                        "OverrideIntensity": true,
+                        "OverrideKeyFrame2Blend": false
+                    }
+                }
+            }, {
+                "Genesys.Gen.BusMixerChannelSequenceItem": {
+                    "TypeID": "0x0003F6D3",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x0014DFE5",
+                        "EndTime": 3.0,
+                        "StartTime": 0.10000000149011612,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Bus": "0x0003F769",
+                        "Automated_ValuesCount": 1,
+                        "Automated_Values": {
+                            "Genesys.Gen.BusMixerChannelSequenceItem.BusMixerChannelDoubleValue": {
+                                "TypeID": "0x0003F6D4",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "ModulatingValue": {
+                                        "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Binding_Exponent": 1.0,
+                                                "Binding_Range_Max": 1.0,
+                                                "Binding_Range_Min": 0.0,
+                                                "Output_Value_Max": 1.0,
+                                                "Output_Value_Min": 0.0,
+                                                "Value": 1.0,
+                                                "AnimPointCount": 3,
+                                                "AnimPoints": [{
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.0,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 1.0,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.8830000162124634,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.9523088932037354,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 0.5180000066757202,
+                                                            "TangentInY": -0.050999999046325684,
+                                                            "TangentOutX": 0.0689999982714653,
+                                                            "TangentOutY": -0.007000000216066837
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 1.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.032999999821186066,
+                                                            "TangentInY": -0.012000000104308128,
+                                                            "TangentOutX": 0.27900001406669617,
+                                                            "TangentOutY": -0.10000000149011612
+                                                        }
+                                                    }
+                                                }],
+                                                "Animation_Modulation_Type": "Multiply",
+                                                "Binding_Modulation_Type": "Multiply",
+                                                "Binding_Evaluate_Once": false,
+                                                "Binding_Invert": false
+                                            }
+                                        }
+                                    },
+                                    "BusMixerChannelProperty": "Gain"
+                                }
+                            }
+                        }
+                    }
+                }
+            }, {
+                "Genesys.Gen.BusMixerChannelSequenceItem": {
+                    "TypeID": "0x0003F6D3",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x0014E01B",
+                        "EndTime": 3.0,
+                        "StartTime": 0.10000000149011612,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Bus": "0x00095B06",
+                        "Automated_ValuesCount": 1,
+                        "Automated_Values": {
+                            "Genesys.Gen.BusMixerChannelSequenceItem.BusMixerChannelDoubleValue": {
+                                "TypeID": "0x0003F6D4",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "ModulatingValue": {
+                                        "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Binding_Exponent": 1.0,
+                                                "Binding_Range_Max": 1.0,
+                                                "Binding_Range_Min": 0.0,
+                                                "Output_Value_Max": 2.0,
+                                                "Output_Value_Min": 1.0,
+                                                "Value": 1.0,
+                                                "AnimPointCount": 4,
+                                                "AnimPoints": [{
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.0,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 1.0,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.024000000208616257,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.05631833150982857,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.024000000208616257,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.8814697265625,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.9063205122947693,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.8661504983901978,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.09288742393255234,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 1.0,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 0.0949999988079071,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 1.0,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }],
+                                                "Animation_Modulation_Type": "Absolute",
+                                                "Binding_Modulation_Type": "Multiply",
+                                                "Binding_Evaluate_Once": false,
+                                                "Binding_Invert": false
+                                            }
+                                        }
+                                    },
+                                    "BusMixerChannelProperty": "Gain"
+                                }
+                            }
+                        }
+                    }
+                }
+            }, {
+                "Genesys.Gen.BusMixerChannelSequenceItem": {
+                    "TypeID": "0x0003F6D3",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x001565B5",
+                        "EndTime": 3.0,
+                        "StartTime": 0.10000000149011612,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Bus": "0x00087BE3",
+                        "Automated_ValuesCount": 1,
+                        "Automated_Values": {
+                            "Genesys.Gen.BusMixerChannelSequenceItem.BusMixerChannelDoubleValue": {
+                                "TypeID": "0x0003F6D4",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "ModulatingValue": {
+                                        "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                            "TypeID": "0x0003F65A",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Binding_Exponent": 1.0,
+                                                "Binding_Range_Max": 1.0,
+                                                "Binding_Range_Min": 0.0,
+                                                "Output_Value_Max": 1.0,
+                                                "Output_Value_Min": 0.0,
+                                                "Value": 1.0,
+                                                "AnimPointCount": 4,
+                                                "AnimPoints": [{
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.9520000219345093,
+                                                            "TangentInY": -0.8500000238418579,
+                                                            "TangentOutX": 0.032999999821186066,
+                                                            "TangentOutY": -0.8500000238418579
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.04100000113248825,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 0.08100000023841858,
+                                                            "TangentInY": 0.0,
+                                                            "TangentOutX": 0.871999979019165,
+                                                            "TangentOutY": 0.0
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 0.9909999966621399,
+                                                            "PositionY": 0.0,
+                                                            "TangentInX": 0.8709999918937683,
+                                                            "TangentInY": 0.13899999856948853,
+                                                            "TangentOutX": 0.04699999839067459,
+                                                            "TangentOutY": 0.00800000037997961
+                                                        }
+                                                    }
+                                                }, {
+                                                    "": {
+                                                        "TypeID": "0x0003F65A",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 1,
+                                                        "Properties": {
+                                                            "PositionX": 1.0,
+                                                            "PositionY": 1.0,
+                                                            "TangentInX": 0.023000000044703484,
+                                                            "TangentInY": 1.2999999523162842,
+                                                            "TangentOutX": 0.9760000109672546,
+                                                            "TangentOutY": 1.2999999523162842
+                                                        }
+                                                    }
+                                                }],
+                                                "Animation_Modulation_Type": "Multiply",
+                                                "Binding_Modulation_Type": "Multiply",
+                                                "Binding_Evaluate_Once": false,
+                                                "Binding_Invert": false
+                                            }
+                                        }
+                                    },
+                                    "BusMixerChannelProperty": "Gain"
+                                }
+                            }
+                        }
+                    }
+                }
+            }, {
+                "Genesys.Gen.WaveSequenceItem": {
+                    "TypeID": "0x0003F3C0",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "EnabledBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "GameChangerID": "0x0014E084",
+                        "EndTime": 3.0,
+                        "StartTime": 0.10000000149011612,
+                        "EnabledBindingEvaluationMode": "Constantly",
+                        "Gain": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 0.20000000298023224,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "Pitch": {
+                            "Genesys.Gen.SequenceItem.ModulatingDoubleValue": {
+                                "TypeID": "0x0003F65A",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "Binding_Exponent": 1.0,
+                                    "Binding_Range_Max": 1.0,
+                                    "Binding_Range_Min": 0.0,
+                                    "Output_Value_Max": 1.0,
+                                    "Output_Value_Min": 0.0,
+                                    "Value": 1.0,
+                                    "AnimPointCount": 0,
+                                    "Animation_Modulation_Type": "Multiply",
+                                    "Binding_Modulation_Type": "Multiply",
+                                    "Binding_Evaluate_Once": false,
+                                    "Binding_Invert": false
+                                }
+                            }
+                        },
+                        "Fade_In": {
+                            "Genesys.Gen.WaveSequenceItem.Fade": {
+                                "TypeID": "0x0003F687",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Curve": 1.0,
+                                    "Time": 0.10000000149011612
+                                }
+                            }
+                        },
+                        "Fade_Out": {
+                            "Genesys.Gen.WaveSequenceItem.Fade": {
+                                "TypeID": "0x0003F687",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Curve": 1.0,
+                                    "Time": 0.20000000298023224
+                                }
+                            }
+                        },
+                        "Snapshot_Property": {
+                            "Capacity": 30,
+                            "Buffer": "Competitor Wrecking Collision"
+                        },
+                        "Transform_Override_Binding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "Mixer_Channel": { "Id": null, "Index": null, "IdType": null },
+                        "WavesCount": 1,
+                        "Waves": { "Id": "0x0014E09D", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                        "Trigger_ProbabilityCount": 0,
+                        "ReTrigger": "Once",
+                        "Type": "Prebuffered_Stream",
+                        "Auto_Pitch": false
+                    }
+                }
+            }],
+            "TimelineControllersCount": 3,
+            "TimelineControllers": [{
+				"Genesys.Gen.JumpTimelineController": {
+					"TypeID": "0x0003F7A4",
+					"TypeIDType": 0,
+					"TypeIDIndex": 0,
+					"Properties": {
+						"EnabledBinding": {
+							"Capacity": 34,
+							"Buffer": "SAS.Analyser[\"Collision\"].IsValid"
+						},
+						"GameChangerID": "0x000F7C01",
+						"TriggerType": "TriggerOnTrue",
+						"TestContinuously": true,
+						"DestinationTime": 0.10000000149011612,
+						"TriggerTime": 0.0
+					}
+				}
+            }, {
+				"Genesys.Gen.JumpTimelineController": {
+					"TypeID": "0x0003F7A4",
+					"TypeIDType": 0,
+					"TypeIDIndex": 0,
+					"Properties": {
+						"EnabledBinding": {
+							"Capacity": 36,
+							"Buffer": "Players.LocalPlayer.ResetInProgress"
+						},
+						"GameChangerID": "0x000F7C1B",
+						"TriggerType": "TriggerOnTrue",
+						"TestContinuously": true,
+						"DestinationTime": 3.0169999599456787,
+						"TriggerTime": 3.117000102996826
+					}
+				}
+            }, {
+				"Genesys.Gen.JumpTimelineController": {
+					"TypeID": "0x0003F7A4",
+					"TypeIDType": 0,
+					"TypeIDIndex": 0,
+					"Properties": {
+						"EnabledBinding": {
+							"Capacity": 17,
+							"Buffer": "SAS.IsValid(NOT)"
+						},
+						"GameChangerID": "0x000F7CC7",
+						"TriggerType": "TriggerOnTrue",
+						"TestContinuously": true,
+						"DestinationTime": 2.5,
+						"TriggerTime": 1.0
+					}
+				}
+            }],
+            "Default_Progression_Controller": "Time"
+        }
+    }
+}

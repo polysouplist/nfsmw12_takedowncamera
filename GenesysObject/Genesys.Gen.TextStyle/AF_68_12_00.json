@@ -1,0 +1,170 @@
+{
+    "Genesys.Gen.TextStyle": {
+        "TypeID": "0x00002A58",
+        "TypeIDType": 0,
+        "TypeIDIndex": 0,
+        "Properties": {
+            "Effect_ColourCount": 4,
+            "Effect_Colour": [0.5, 0.5, 0.5, 1.0],
+            "Font_ColourCount": 4,
+            "Font_Colour": [0.5972017645835876, 0.015208514407277107, 0.021219009533524513, 1.0],
+            "Bold_Font_Asset": "0x000F98A1",
+            "Bold_Font_Asset_SD": "0x000F98A1",
+            "Effect_Colour_Palette": "0x00000000",
+            "Font_Asset": "0x000F98A1",
+            "Font_Asset_SD": "0x000F98A1",
+            "Font_Colour_Palette": "0x00000000",
+            "GameChangerID": "0x001268AF",
+            "Type_Out_Sound": "0x00000000",
+            "Character_Spacing": -1.0,
+            "EffectDistance": 2.0,
+            "Fixed_Width_Number_Spacing": 0.0,
+            "Font_Size": 28.0,
+            "Font_Size_SD": 28.0,
+            "Italic_Angle": 0.0,
+            "Line_Spacing": 2.0,
+            "Outdent_Angle": 0.0,
+            "Localisation_Asset": {
+                "Genesys.Gen.TextStyleLocalisation": {
+                    "TypeID": "0x00002A5A",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x001D39B7",
+                        "LocalesCount": 7,
+                        "Locales": [{
+                            "Genesys.Gen.TextStyleLocalisation.Locale": {
+                                "TypeID": "0x0000334C",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Bold_Font_Asset": "0x00000000",
+                                    "Bold_Font_Asset_SD": "0x00000000",
+                                    "Font_Asset": "0x00017BE7",
+                                    "Font_Asset_SD": "0x00017BE7",
+                                    "Character_Spacing": -1.0,
+                                    "EffectDistance": 0.5,
+                                    "Font_Size": 32.0,
+                                    "Font_Size_SD": 32.0,
+                                    "Line_Spacing": 2.0,
+                                    "Language": "Japanese"
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.TextStyleLocalisation.Locale": {
+                                "TypeID": "0x0000334C",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Bold_Font_Asset": "0x00000000",
+                                    "Bold_Font_Asset_SD": "0x00000000",
+                                    "Font_Asset": "0x00017B57",
+                                    "Font_Asset_SD": "0x00017B57",
+                                    "Character_Spacing": -1.0,
+                                    "EffectDistance": 0.5,
+                                    "Font_Size": 28.0,
+                                    "Font_Size_SD": 28.0,
+                                    "Line_Spacing": 2.0,
+                                    "Language": "Chinese_Traditional"
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.TextStyleLocalisation.Locale": {
+                                "TypeID": "0x0000334C",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Bold_Font_Asset": "0x001C3104",
+                                    "Bold_Font_Asset_SD": "0x001C3104",
+                                    "Font_Asset": "0x001C3104",
+                                    "Font_Asset_SD": "0x001C3104",
+                                    "Character_Spacing": -1.0,
+                                    "EffectDistance": 2.0,
+                                    "Font_Size": 28.0,
+                                    "Font_Size_SD": 28.0,
+                                    "Line_Spacing": 2.0,
+                                    "Language": "Russian"
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.TextStyleLocalisation.Locale": {
+                                "TypeID": "0x0000334C",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Bold_Font_Asset": "0x001C3104",
+                                    "Bold_Font_Asset_SD": "0x001C3104",
+                                    "Font_Asset": "0x001C3104",
+                                    "Font_Asset_SD": "0x001C3104",
+                                    "Character_Spacing": -1.0,
+                                    "EffectDistance": 2.0,
+                                    "Font_Size": 28.0,
+                                    "Font_Size_SD": 28.0,
+                                    "Line_Spacing": 2.0,
+                                    "Language": "Polish"
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.TextStyleLocalisation.Locale": {
+                                "TypeID": "0x0000334C",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Bold_Font_Asset": "0x001C3104",
+                                    "Bold_Font_Asset_SD": "0x001C3104",
+                                    "Font_Asset": "0x001C3104",
+                                    "Font_Asset_SD": "0x001C3104",
+                                    "Character_Spacing": -1.0,
+                                    "EffectDistance": 2.0,
+                                    "Font_Size": 28.0,
+                                    "Font_Size_SD": 28.0,
+                                    "Line_Spacing": 2.0,
+                                    "Language": "Czech"
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.TextStyleLocalisation.Locale": {
+                                "TypeID": "0x0000334C",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Bold_Font_Asset": "0x001C3104",
+                                    "Bold_Font_Asset_SD": "0x001C3104",
+                                    "Font_Asset": "0x001C3104",
+                                    "Font_Asset_SD": "0x001C3104",
+                                    "Character_Spacing": -1.0,
+                                    "EffectDistance": 2.0,
+                                    "Font_Size": 28.0,
+                                    "Font_Size_SD": 28.0,
+                                    "Line_Spacing": 2.0,
+                                    "Language": "Hungarian"
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.TextStyleLocalisation.Locale": {
+                                "TypeID": "0x0000334C",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Bold_Font_Asset": "0x00000000",
+                                    "Bold_Font_Asset_SD": "0x00000000",
+                                    "Font_Asset": "0x0011DA53",
+                                    "Font_Asset_SD": "0x0011DA53",
+                                    "Character_Spacing": 0.0,
+                                    "EffectDistance": 0.30000001192092896,
+                                    "Font_Size": 36.0,
+                                    "Font_Size_SD": 36.0,
+                                    "Line_Spacing": 2.0,
+                                    "Language": "Arabic"
+                                }
+                            }
+                        }]
+                    }
+                }
+            },
+            "Text_Effect": "None",
+            "Fixed_Width_Numbers": false,
+            "Italics": false
+        }
+    }
+}

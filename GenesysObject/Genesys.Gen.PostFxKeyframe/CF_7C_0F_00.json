@@ -1,0 +1,100 @@
+{
+    "Genesys.Gen.PostFxKeyframe": {
+        "TypeID": "0x000029C8",
+        "TypeIDType": 0,
+        "TypeIDIndex": 0,
+        "Properties": {
+            "Vignette": {
+                "Genesys.Gen.PostFxKeyframe.Vignette": {
+                    "TypeID": "0x00003312",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "Centre": {
+                            "Elements": [0.5, 0.5]
+                        },
+                        "Scale": {
+                            "Elements": [1.0, 1.0]
+                        },
+                        "ColourInner": {
+                            "Elements": [1.0, 1.0, 1.0, 1.0]
+                        },
+                        "ColourOuter": {
+                            "Elements": [1.0, 1.0, 1.0, 1.0]
+                        },
+                        "GameChangerID": "0x00000000",
+                        "FisheyeOffset": 0.0,
+                        "FisheyePower": 0.0,
+                        "FisheyeScale": 1.0,
+                        "BufferDepthTexture": 0.0,
+                        "Sharpness": 0.0
+                    }
+                }
+            },
+            "Bloom": {
+                "Genesys.Gen.PostFxKeyframe.Bloom": {
+                    "TypeID": "0x00003311",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "Colour": {
+                            "Elements": [0.4020000100135803, 0.4020000100135803, 0.4019777774810791, 1.0]
+                        },
+                        "GameChangerID": "0x00000000",
+                        "DarkBloomWeight": 0.6499999761581421,
+                        "DarkBloomWhitePoint": 0.20000000298023224,
+                        "LargeWeight": 0.0,
+                        "Luminance": 1.0,
+                        "MediumWeight": 0.4000000059604645,
+                        "Saturation": 0.0,
+                        "SmallWeight": 1.350000023841858,
+                        "Threshold": 0.7400000095367432,
+                        "ThresholdLarge": 1.0,
+                        "ThresholdMedium": -0.10899999737739563
+                    }
+                }
+            },
+            "General": {
+                "Genesys.Gen.PostFxKeyframe.General": {
+                    "TypeID": "0x00003313",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x00000000",
+                        "CarMotionBlur": 0.15000000596046448,
+                        "WorldColourCubeWeight": 1.0,
+                        "WorldMotionBlur": 0.3499999940395355,
+                        "WorldSaturation": 1.0,
+                        "Motion_Blur_Quality": "Realtime"
+                    }
+                }
+            },
+            "DOF": {
+                "Genesys.Gen.PostFxKeyframe.Depth_of_Field": {
+                    "TypeID": "0x00003314",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x00000000",
+                        "DOFAperture": 300.0,
+                        "DOFFocalPlane": 100.0,
+                        "DOFLensLength": 100.0
+                    }
+                }
+            },
+            "Stereo_3D": {
+                "Genesys.Gen.PostFxKeyframe.Stereo_3D": {
+                    "TypeID": "0x00003315",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x00000000",
+                        "Eye_Separation_Distance": 0.03500000014901161,
+                        "Focus_Distance": 6.5
+                    }
+                }
+            },
+            "GameChangerID": "0x000F7CCF"
+        }
+    }
+}

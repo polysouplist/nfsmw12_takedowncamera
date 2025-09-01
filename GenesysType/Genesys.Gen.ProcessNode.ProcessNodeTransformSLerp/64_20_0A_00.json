@@ -1,0 +1,123 @@
+{
+    "Genesys.Gen.ProcessNode.ProcessNodeTransformSLerp": {
+        "ID": "0x000A2064",
+        "Version": "0xAC6CDDAF",
+        "Size": "0x1C",
+        "Alignment": "0x4",
+        "NativeType": "E_NATIVETYPE_GENESYSOBJECT",
+        "GenesysVersion": "0x2",
+        "BaseTypeInfo": {
+            "Id": "0x000F7B5A",
+            "ResourceTypeId": 0,
+            "Index": 0,
+            "IdType": "E_ID_TYPE_GAMECHANGER",
+            "BaseType": "Genesys.Gen.ProcessNode.ProcessNodeTransform",
+            "BaseTypeVersion": "0x8D536C8C"
+        },
+        "Properties": {
+			"EnabledBinding": {
+                "Type": "CgsCore.StringBase",
+                "TypeVersion": "0xBEEAFB95",
+                "ImportNativeType": "E_NATIVETYPE_OBJECT",
+                "Offset": "0xC",
+                "Count": "0x1",
+                "TypeSize": "0x8",
+                "TypeAlignment": "0x4",
+                "ValueType": [
+                    "E_VALUETYPE_VALUE"
+                ],
+                "ImportTypeInfo": {
+                    "Id": "0x40404301",
+                    "ResourceTypeId": 0,
+                    "Index": 0,
+                    "IdType": "E_ID_TYPE_NORMAL"
+                },
+                "ArrayCountProperty": null,
+                "Properties": {
+                    "Buffer": {
+                        "Type": "char",
+                        "TypeVersion": "0xF7C15205",
+                        "ImportNativeType": "E_NATIVETYPE_CHAR",
+                        "Offset": "0x0",
+                        "Count": "0x1",
+                        "TypeSize": "0x1",
+                        "TypeAlignment": "0x1",
+                        "ValueType": [
+                            "E_VALUETYPE_OFFSET",
+                            "E_VALUETYPE_ARRAY",
+                            "E_VALUETYPE_VALUE"
+                        ],
+                        "ImportTypeInfo": {
+                            "Id": "0x8CFE579F",
+                            "ResourceTypeId": 0,
+                            "Index": 0,
+                            "IdType": "E_ID_TYPE_NORMAL"
+                        },
+                        "ArrayCountProperty": "Capacity",
+                        "Properties": {}
+                    },
+                    "Capacity": {
+                        "Type": "uint32_t",
+                        "TypeVersion": "0x69652ED4",
+                        "ImportNativeType": "E_NATIVETYPE_UNSIGNED_INTEGER",
+                        "Offset": "0x4",
+                        "Count": "0x1",
+                        "TypeSize": "0x4",
+                        "TypeAlignment": "0x4",
+                        "ValueType": [
+                            "E_VALUETYPE_VALUE"
+                        ],
+                        "ImportTypeInfo": {
+                            "Id": "0x0E2AF381",
+                            "ResourceTypeId": 0,
+                            "Index": 0,
+                            "IdType": "E_ID_TYPE_NORMAL"
+                        },
+                        "ArrayCountProperty": null,
+                        "Properties": {}
+                    }
+                }
+            },
+            "GameChangerID": {
+                "Type": "CgsCore.UniqueId",
+                "TypeVersion": "0xEFB90683",
+                "ImportNativeType": "E_NATIVETYPE_INTEGER",
+                "Offset": "0x14",
+                "Count": "0x1",
+                "TypeSize": "0x4",
+                "TypeAlignment": "0x4",
+                "ValueType": [
+                    "E_VALUETYPE_VALUE"
+                ],
+                "ImportTypeInfo": {
+                    "Id": "0xB92285F2",
+                    "ResourceTypeId": 0,
+                    "Index": 0,
+                    "IdType": "E_ID_TYPE_NORMAL"
+                },
+                "ArrayCountProperty": null,
+                "Properties": {}
+            },
+            "LerpFactor": {
+                "Type": "float32_t",
+                "TypeVersion": "0x9F5697E4",
+                "ImportNativeType": "E_NATIVETYPE_FLOAT",
+                "Offset": "0x18",
+                "Count": "0x1",
+                "TypeSize": "0x4",
+                "TypeAlignment": "0x4",
+                "ValueType": [
+                    "E_VALUETYPE_VALUE"
+                ],
+                "ImportTypeInfo": {
+                    "Id": "0x530A6D87",
+                    "ResourceTypeId": 0,
+                    "Index": 0,
+                    "IdType": "E_ID_TYPE_NORMAL"
+                },
+                "ArrayCountProperty": null,
+                "Properties": {}
+            }
+        }
+    }
+}

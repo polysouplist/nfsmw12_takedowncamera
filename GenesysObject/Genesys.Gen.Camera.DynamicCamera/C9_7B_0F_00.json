@@ -1,0 +1,241 @@
+{
+    "Genesys.Gen.Camera.DynamicCamera": {
+        "TypeID": "0x000F7B60",
+        "TypeIDType": 0,
+        "TypeIDIndex": 0,
+        "Properties": {
+            "GameChangerID": "0x000F7BC9",
+            "FocalDistanceNodeList": {
+                "Genesys.Gen.ProcessNode.ProcessNodeList": {
+                    "TypeID": "0x000F7B55",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x000F7BC4",
+                        "ProcessNodesCount": 2,
+                        "ProcessNodes": [{
+                            "Genesys.Gen.ProcessNode.CameraDistanceFrom": {
+                                "TypeID": "0x000A2034",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "EnabledBinding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "GameChangerID": "0x000F7BC5",
+                                    "TargetBinding": {
+                                        "Capacity": 29,
+                                        "Buffer": "SAS.Analyser[\"AI\"].Transform"
+                                    }
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.ProcessNode.ProcessNodeFloat32Offset": {
+                                "TypeID": "0x000F7B57",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "EnabledBinding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "GameChangerID": "0x000F7BD0",
+                                    "ValueToAdd": -0.5
+                                }
+                            }
+                        }]
+                    }
+                }
+            },
+            "FOVNodeList": {
+                "Genesys.Gen.ProcessNode.ProcessNodeList": {
+                    "TypeID": "0x000F7B55",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x000F7BC7",
+                        "ProcessNodesCount": 1,
+                        "ProcessNodes": {
+                            "Genesys.Gen.ProcessNode.CameraFOVZoom": {
+                                "TypeID": "0x000A2066",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "EnabledBinding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "GameChangerID": "0x000F7BD1",
+                                    "TargetBinding": {
+                                        "Capacity": 29,
+                                        "Buffer": "SAS.Analyser[\"AI\"].Transform"
+                                    },
+                                    "DesiredPerceivedDistance": 10.0,
+                                    "MaximumFOV": 90.0,
+                                    "MinimumFOV": 20.0
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "FStopNodeList": {
+                "Genesys.Gen.ProcessNode.ProcessNodeList": {
+                    "TypeID": "0x000F7B55",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x000F7BC8",
+                        "ProcessNodesCount": 1,
+                        "ProcessNodes": {
+                            "Genesys.Gen.ProcessNode.ProcessNodeFloat32Set": {
+                                "TypeID": "0x000A2033",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "EnabledBinding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "GameChangerID": "0x000F7BCA",
+                                    "Value": 100.0
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "TransformNodeList": {
+                "Genesys.Gen.ProcessNode.ProcessNodeList": {
+                    "TypeID": "0x000F7B55",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "GameChangerID": "0x000F7BCD",
+                        "ProcessNodesCount": 7,
+                        "ProcessNodes": [{
+                            "Genesys.Gen.ProcessNode.ProcessNodeTransformBinding": {
+                                "TypeID": "0x000A1FDD",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "EnabledBinding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "GameChangerID": "0x000F7BCB",
+                                    "Binding": {
+                                        "Capacity": 37,
+                                        "Buffer": "SAS.Analyser[\"ImpactShot\"].Transform"
+                                    },
+                                    "ContinousEvaluation": true
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.ProcessNode.ProcessNodeTransformTranslation": {
+                                "TypeID": "0x000F7B5B",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "EnabledBinding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "GameChangerID": "0x000F7BCF",
+                                    "Translation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    }
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.ProcessNode.ProcessNodeTransformSLerp": {
+                                "TypeID": "0x000A2064",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+									"EnabledBinding": {
+										"Capacity": 1,
+										"Buffer": ""
+									},
+                                    "GameChangerID": "0x000F7CC4",
+                                    "LerpFactor": 0.5
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.ProcessNode.CameraTransformLookAt": {
+                                "TypeID": "0x000A1FE5",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "EnabledBinding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "GameChangerID": "0x000F7BCC",
+                                    "ScreenOffset": {
+                                        "Elements": [0.0, 0.0]
+                                    },
+                                    "PositionBinding": {
+                                        "Capacity": 28,
+                                        "Buffer": "SAS.Analyser[\"AI\"].Position"
+                                    },
+                                    "ContinuousEvaluation": true
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.ProcessNode.ProcessNodeTransformRotationEulerXYZ": {
+                                "TypeID": "0x000A1FDE",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+									"EnabledBinding": {
+										"Capacity": 1,
+										"Buffer": ""
+									},
+                                    "GameChangerID": "0x000F8396",
+                                    "Rotation": {
+                                        "Elements": [0.0, 0.0, 0.0]
+                                    }
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.ProcessNode.CameraTransformLerpLookAt": {
+                                "TypeID": "0x000A1FE6",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "EnabledBinding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "GameChangerID": "0x000F7BCE",
+                                    "TrackingAcceleration": 1.0,
+                                    "TrackingSpeed": 1.0,
+                                    "TrackingTolerance": 0.0
+                                }
+                            }
+                        }, {
+                            "Genesys.Gen.ProcessNode.CameraTransformCollider": {
+                                "TypeID": "0x000A1FE0",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "EnabledBinding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "GameChangerID": "0x000F7B91",
+                                    "LookAtBinding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    }
+                                }
+                            }
+                        }]
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,281 @@
+{
+    "Genesys.Gen.UILayout": {
+        "TypeID": "0x00002A8B",
+        "TypeIDType": 0,
+        "TypeIDIndex": 0,
+        "Properties": {
+            "GameChangerID": "0x000E946F",
+            "ElementsCount": 1,
+            "Elements": {
+                "Genesys.Gen.UIElement_BackedLabel": {
+                    "TypeID": "0x000F779D",
+                    "TypeIDType": 0,
+                    "TypeIDIndex": 0,
+                    "Properties": {
+                        "UIRenderingData": {
+                            "": {
+                                "TypeID": "0x00002A7B",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 6,
+                                "Properties": {
+                                    "TextureHandle": { "Id": null, "Index": null, "IdType": null },
+                                    "MaterialRef": "0x00006CBD",
+                                    "MeshesCount": 1,
+                                    "Meshes": { "Id": "0xC5F6DFD5", "Index": 0, "IdType": "E_ID_TYPE_NORMAL" }
+                                }
+                            }
+                        },
+                        "HeightScale_Binding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "PositionX_Binding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "PositionY_Binding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "Rotation_Binding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "SequenceIdentifier": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "VisibilityBinding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "WidthScale_Binding": {
+                            "Capacity": 1,
+                            "Buffer": ""
+                        },
+                        "Material": { "Id": "0x00017A95", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                        "GameChangerID": "0x00166F89",
+                        "SoundsCount": 0,
+                        "TransitionInSound": "0x00000000",
+                        "TransitionOutSound": "0x00000000",
+                        "EffectTexturesCount": 0,
+                        "Height": 28.0,
+                        "PositionX": 19.0,
+                        "PositionY": 30.0,
+                        "Rotation": 0.0,
+                        "Width": 479.0,
+                        "IdleBehaviourCount": 0,
+                        "TransitionInBehaviourCount": 1,
+                        "TransitionInBehaviour": {
+                            "": {
+                                "TypeID": "0x00002A7B",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 7,
+                                "Properties": {
+                                    "Parameters": {
+                                        "Capacity": 3,
+                                        "Buffer": "IN"
+                                    },
+                                    "Sound": "0x00000000",
+                                    "Delay": 0.0,
+                                    "Duration": 100.0,
+                                    "Type": "Fade",
+                                    "Ease": "None",
+                                    "Noise": "None"
+                                }
+                            }
+                        },
+                        "TransitionOutBehaviourCount": 1,
+                        "TransitionOutBehaviour": {
+                            "": {
+                                "TypeID": "0x00002A7B",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 7,
+                                "Properties": {
+                                    "Parameters": {
+                                        "Capacity": 4,
+                                        "Buffer": "OUT"
+                                    },
+                                    "Sound": "0x00000000",
+                                    "Delay": 0.0,
+                                    "Duration": 100.0,
+                                    "Type": "Fade",
+                                    "Ease": "None",
+                                    "Noise": "None"
+                                }
+                            }
+                        },
+                        "EffectConstantsCount": 0,
+                        "TimelinesCount": 0,
+                        "TechniqueAssetId": 96916,
+                        "AffectsFlow": true,
+                        "AffectsFlowWhenNotVisible": true,
+                        "Anchor": "Centre_Left",
+                        "SequenceTriggerIndex": 0,
+                        "TechniqueIndex": 10,
+                        "TextProperties": {
+                            "Genesys.Gen.UIElementBase.TextProperties": {
+                                "TypeID": "0x00003361",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "ColourBinding": {
+                                        "Capacity": 1,
+                                        "Buffer": ""
+                                    },
+                                    "TextStyle": { "Id": "0x001268AF", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                                    "AutoEllipsis": false,
+                                    "WordSquash": false,
+                                    "WordWrap": false,
+                                    "Justification": "LEFT"
+                                }
+                            }
+                        },
+                        "DisplayText": {
+                            "Genesys.Gen.UIElementBase.String": {
+                                "TypeID": "0x0000335B",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Binding": {
+                                        "Capacity": 28,
+                                        "Buffer": "UISequences.Params[#].Text1"
+                                    },
+                                    "StringRef": "0x00000000"
+                                }
+                            }
+                        },
+                        "ForcedWidth": 0,
+                        "TextAffectsFlowLayout": false,
+                        "MarginsCount": 4,
+                        "Margins": [13.0, 12.0, 13.0, 8.0],
+                        "MinHeight": 0.0,
+                        "MinWidth": 0.0,
+                        "BodyBacking": {
+                            "Genesys.Gen.UISubImage": {
+                                "TypeID": "0x00003360",
+                                "TypeIDType": 0,
+                                "TypeIDIndex": 0,
+                                "Properties": {
+                                    "Asset": {
+                                        "Genesys.Gen.UISubElement_Image": {
+                                            "TypeID": "0x00002A94",
+                                            "TypeIDType": 0,
+                                            "TypeIDIndex": 0,
+                                            "Properties": {
+                                                "UIRenderingData": {
+                                                    "": {
+                                                        "TypeID": "0x00002A7B",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 6,
+                                                        "Properties": {
+                                                            "TextureHandle": { "Id": "0x000F77B8", "Index": 1, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                                                            "MaterialRef": "0x00006CBD",
+                                                            "MeshesCount": 1,
+                                                            "Meshes": { "Id": "0xDE9B24F9", "Index": 0, "IdType": "E_ID_TYPE_NORMAL" }
+                                                        }
+                                                    }
+                                                },
+                                                "HeightScale_Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "PositionX_Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "PositionY_Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Rotation_Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "SequenceIdentifier": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "VisibilityBinding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "WidthScale_Binding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "Material": { "Id": "0x00017A95", "Index": 0, "IdType": "E_ID_TYPE_GAMECHANGER" },
+                                                "GameChangerID": "0x00166F8A",
+                                                "SoundsCount": 0,
+                                                "TransitionInSound": "0x00000000",
+                                                "TransitionOutSound": "0x00000000",
+                                                "EffectTexturesCount": 0,
+                                                "Height": 30.0,
+                                                "PositionX": 20.0,
+                                                "PositionY": 20.0,
+                                                "Rotation": 0.0,
+                                                "Width": 300.0,
+                                                "IdleBehaviourCount": 0,
+                                                "TransitionInBehaviourCount": 0,
+                                                "TransitionOutBehaviourCount": 0,
+                                                "EffectConstantsCount": 0,
+                                                "TimelinesCount": 0,
+                                                "TechniqueAssetId": 96916,
+                                                "AffectsFlow": true,
+                                                "AffectsFlowWhenNotVisible": true,
+                                                "Anchor": "Top_Left",
+                                                "SequenceTriggerIndex": 0,
+                                                "TechniqueIndex": 10,
+                                                "Tint": {
+                                                    "Genesys.Gen.UIElement_PrototypeImage.TintProperties": {
+                                                        "TypeID": "0x00003372",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 0,
+                                                        "Properties": {
+                                                            "ValueCount": 4,
+                                                            "Value": [1.0, 1.0, 1.0, 1.0],
+                                                            "Binding": {
+                                                                "Capacity": 1,
+                                                                "Buffer": ""
+                                                            },
+                                                            "ColourPaletteName": {
+                                                                "Capacity": 17,
+                                                                "Buffer": "HUD_TEXT_BACKING"
+                                                            },
+                                                            "ColourPalette": "0x0011E4D9"
+                                                        }
+                                                    }
+                                                },
+                                                "Opacity": {
+                                                    "Genesys.Gen.UIElementBase.Opacity": {
+                                                        "TypeID": "0x00003367",
+                                                        "TypeIDType": 0,
+                                                        "TypeIDIndex": 0,
+                                                        "Properties": {
+                                                            "Binding": {
+                                                                "Capacity": 1,
+                                                                "Buffer": ""
+                                                            },
+                                                            "Value": 100
+                                                        }
+                                                    }
+                                                },
+                                                "ImageBinding": {
+                                                    "Capacity": 1,
+                                                    "Buffer": ""
+                                                },
+                                                "ImageSource": "0x000F77B8",
+                                                "FlipHorizontal": false,
+                                                "FlipVertical": false
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
